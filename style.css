@@ -155,7 +155,7 @@ body {
     align-items: center;
     gap: 18px;
     position: relative;
-    z-index: 10;
+    /* z-index: 10; */
 }
 
 .login-link {
@@ -429,14 +429,15 @@ body {
     font-family: "Inter", "Segoe UI", "Roboto", Arial, sans-serif;
 }
 .trust a{
-     background: #1a73e8;
+    background: #1a73e8;
     color: #fff;
-    padding: 12px 28px;
+    padding: 5px 32px;
     border-radius: 8px;
     font-weight: 600;
     text-decoration: none;
     transition: background-color 0.2s ease;
-    height: 50px;
+    height: 30px;
+    text-align: center;
 }
 .trust a:hover{
      background-color: #1557b0;
@@ -1107,12 +1108,6 @@ hr {
   margin-top: 20px;
 }
 
-/* ============================================
-   RESPONSIVE CSS - MOBILE FRIENDLY
-   ONLY SCALES & ADJUSTS WITHOUT BREAKING
-   ============================================ */
-
-/* Tablet (768px and below) */
 @media (max-width: 768px) {
   .custom-navbar {
     height: 40vh;
@@ -1134,7 +1129,7 @@ hr {
   .logo img {
     height: 32px;
     margin-right: 16px;
-    margin-top: -370px;
+    margin-top: -170px;
   }
 
   .hamburger-btn {
@@ -1268,7 +1263,7 @@ hr {
   }
 
   .btrust {
-    padding: 60px 20px;
+    padding: 50px 8px;
   }
 
   .trust {
@@ -1353,23 +1348,28 @@ hr {
     max-width: 700px;
   }
 }
-
+/* 
 /* Mobile (480px and below) */
-@media (max-width: 480px) {
+ @media (max-width: 480px) {
   .custom-navbar {
     min-height: 70vh;
-    padding: 12px 15px;
+    padding: 15px 8px;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
   }
 
   .logo img {
     height: 28px;
     margin-right: 10px;
+    margin-bottom: 190px;
   }
 
   .navbar-right {
     flex-direction: column;
     width: 100%;
   }
+  
 
   .login-link,
   .signup-btn {
@@ -1534,4 +1534,4 @@ hr {
   .carding a h4 {
     font-size: 18px;
   }
-}
+} 

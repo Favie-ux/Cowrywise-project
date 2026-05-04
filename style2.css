@@ -13,7 +13,7 @@ html body{
      background-repeat: no-repeat;
      background-size: height 300px;
 }
-.bodyy1{
+.signup-layout{
     display: flex;
     gap: 10%;
 }
@@ -85,7 +85,7 @@ input{
   font-size: 1rem;
   color: #0f2147;
 }
-.primary-btn {
+.submit-button {
   width: 100%;
   min-height: 56px;
   border: none;
@@ -96,43 +96,43 @@ input{
   font-weight: 500;
   cursor: pointer;
 }
-.formbottom img{
+.signup-footer img{
   width: 30px;
   height: 30px;
 }
-.formbottom span{
+.signup-footer span{
     color: #687fa1;
     font-size: 15px;
     font-weight: 500;
 }
-.formbottom{
+.signup-footer{
     display: flex;
     gap: 40%;
 }
-.formbottom a{
+.signup-footer a{
     text-decoration: none;
     color: #0054ff;
     font-weight: 500;
     font-size: 13px;
 }
-.bodyy2{
+.signup-promo{
     margin: 0 auto;
     padding-left: 10px;
     padding-top: 30px;
     padding-right: 10px;
     
 }
-.bodyy2 h3{
+.signup-promo h3{
      font-size: 30px;
     font-weight: 600;
     color: #0a2f66;
     letter-spacing: -1px;
 }
-.bodyy2 p{
+.signup-promo p{
     font-size: 18px;
     color: #6c82a3;
 }
-.bodyy2 button{
+.signup-promo button{
     border: none;
     border-radius: 50%;
     background-color: white;
@@ -143,14 +143,14 @@ input{
     padding: 3px 3px 3px 3px;
     border-radius: 5px; 
 }
-.bodyy2 button:hover{
+.signup-promo button:hover{
     box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
 }
-.bodyy2 button img{
+.signup-promo button img{
     width: 15px;
     height: 15px;
 }
-.fab {
+.support-button {
   position: fixed;
   right: 30px;
   bottom: 24px;
@@ -165,7 +165,7 @@ input{
   box-shadow: 0 18px 30px rgba(0, 84, 255, 0.2);
 }
 @media screen and (max-width: 768px) {
-    .bodyy1 {
+    .signup-layout {
         flex-direction: column; 
     }
     .form {
@@ -176,7 +176,7 @@ input{
         font-size: 40px;
         text-align: left;
     }
-    .formbottom{
+    .signup-footer{
         font-size: 10px;
         gap: 5%;
     }
